@@ -1,48 +1,74 @@
 # ML Product Analytics & Sales Forecasting
 
-An end-to-end retail analytics and machine learning project built to analyze customer behavior, product performance, sales trends, and revenue patterns using the Online Retail II dataset.
+An end-to-end **retail analytics and machine learning project** that transforms transactional retail data into actionable business insights through exploratory data analysis, SQL analytics, customer segmentation, sales prediction, revenue forecasting, and Power BI visualization.
 
-The project combines **Python, SQL, MySQL, Machine Learning, and Power BI** to transform raw retail transactions into structured business insights, customer segments, sales predictions, and future revenue forecasts.
+The project combines **Python, SQL, MySQL, Scikit-learn, machine learning, data visualization, automated testing, and Power BI** to build a complete retail analytics workflow from raw transaction data to business intelligence and predictive analytics.
 
 ---
 
 ## Project Overview
 
-Retail businesses generate large volumes of transactional data, but raw transaction records alone do not provide clear business insights.
+Retail businesses generate large volumes of transactional data containing information about invoices, products, customers, quantities, prices, dates, and countries.
 
-This project develops a complete analytics pipeline that processes retail transaction data and answers important business questions related to:
+This project transforms that raw transactional data into structured analytical information that can be used to understand:
 
 - Revenue performance
+- Sales trends
 - Customer purchasing behavior
+- Customer value
 - Product performance
 - Geographic sales
 - Seasonal sales patterns
-- Customer value segmentation
-- Invoice-level sales prediction
-- Future monthly revenue forecasting
+- Customer segments
+- Invoice-level sales predictions
+- Future monthly revenue
 
-The project includes data preprocessing, feature engineering, SQL analytics, exploratory data analysis, machine learning, model evaluation, automated testing, and an interactive Power BI dashboard.
+The project follows an end-to-end workflow covering data preparation, feature engineering, SQL analytics, exploratory data analysis, machine learning, model evaluation, reporting, automated testing, and business intelligence.
+
+### What the Project Does
+
+- Cleans and preprocesses retail transaction data
+- Performs exploratory data analysis using Python
+- Calculates revenue and other business metrics
+- Analyzes monthly and quarterly revenue
+- Identifies high-performing customers
+- Analyzes customer purchasing behavior
+- Identifies top-performing products
+- Analyzes sales by country
+- Analyzes monthly and seasonal sales patterns
+- Performs customer segmentation using K-Means clustering
+- Predicts invoice-level sales outcomes using Random Forest Regression
+- Forecasts monthly revenue for the next 12 months
+- Evaluates machine learning models using regression metrics
+- Generates structured analytical reports
+- Generates business and machine learning visualizations
+- Stores and analyzes data using MySQL and SQL
+- Provides an interactive Power BI dashboard
+- Includes automated unit tests for core machine learning components
 
 ---
 
-## Business Objectives
+# Business Objectives
 
-The main objectives of this project are to:
+The project was developed to demonstrate how retail transaction data can be transformed into useful information for business decision-making.
 
-- Analyze historical retail sales and revenue trends
-- Identify high-performing customers and products
-- Understand customer purchasing behavior
+The main objectives are to:
+
+- Understand historical retail sales and revenue performance
+- Identify high-value customers
+- Understand customer purchasing patterns
+- Identify high-performing products
 - Analyze sales performance across countries
-- Identify seasonal and monthly sales patterns
-- Segment customers based on purchasing behavior
+- Identify monthly and seasonal sales patterns
+- Segment customers according to purchasing behavior
 - Predict invoice-level sales outcomes
 - Forecast future monthly revenue
-- Evaluate machine learning model performance
-- Present business insights through an interactive Power BI dashboard
+- Evaluate the performance of machine learning models
+- Present analytical results through an interactive Power BI dashboard
 
 ---
 
-## Project Workflow
+# Project Workflow
 
 ```text
 Online Retail II Dataset
@@ -59,41 +85,48 @@ Feature Engineering
           v
 Processed Retail Dataset
           |
-          +----------------------+
-          |                      |
-          v                      v
-     MySQL Database         Python Analytics
-          |                      |
-          v                      v
-    SQL Analytics             EDA
-                                 |
-                +----------------+----------------+
-                |                                 |
-                v                                 v
-      Customer Segmentation              Product & Sales Analysis
-          K-Means Clustering
-                |
-                v
-        Customer Value Groups
-                |
-                +----------------+
-                                 |
-                                 v
-                      Machine Learning Models
-                                 |
-                    +------------+------------+
-                    |                         |
-                    v                         v
-             Sales Prediction         Revenue Forecasting
-             Random Forest            Random Forest
-                    |                         |
-                    +------------+------------+
-                                 |
-                                 v
-                         Model Evaluation
-                                 |
-                                 v
-                         Power BI Dashboard
-                                 |
-                                 v
-                          Business Insights
+          +-----------------------------+
+          |                             |
+          v                             v
+    MySQL Database               Python Analytics
+          |                             |
+          v                             v
+    SQL Analytics              Exploratory Data Analysis
+                                      |
+                     +----------------+----------------+
+                     |                |                |
+                     v                v                v
+                Revenue          Customer          Product
+                Analysis         Analysis          Analysis
+                     |                |                |
+                     +----------------+----------------+
+                                      |
+                                      v
+                               Sales Analysis
+                                      |
+                                      v
+                            Customer Segmentation
+                                K-Means Clustering
+                                      |
+                                      v
+                             Machine Learning
+                                      |
+                       +--------------+--------------+
+                       |                             |
+                       v                             v
+                Sales Prediction              Revenue Forecasting
+                Random Forest                 Random Forest
+                       |                             |
+                       +--------------+--------------+
+                                      |
+                                      v
+                              Model Evaluation
+                                      |
+                                      v
+                            Reports & Visualizations
+                                      |
+                                      v
+                             Power BI Dashboard
+                                      |
+                                      v
+                              Business Insights
